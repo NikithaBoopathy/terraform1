@@ -1,0 +1,9 @@
+Navigate to your root directory (my-terraform-project/) in your terminal.
+
+Run terraform init to initialize the provider and the module.
+
+Run terraform plan to see the resources that will be created.
+
+Run terraform apply to create the infrastructure. (You will see the outputs from the root outputs.tf printed in your terminal upon completion).
+
+git commands
